@@ -90,8 +90,8 @@ $6,000 for each firm. The last column assumes a firm charges $300 per case.
 | 1 | $186,000 | $37,200 | $18,600 | 62 |
 | 5 | $210,000 | $42,000 | $4,200 | 14 |
 | 10 | $240,000 | $48,000 | $2,400 | 8 |
-| 25 | $330,000 | $66,000 | $1,320 | 4 |
-| 50 | $480,000 | $96,000 | $960 | 3 |
+| 25 | $330,000 | $66,000 | $1,320 | 5 |
+| 50 | $480,000 | $96,000 | $960 | 4 |
 
 The first few firms can't carry the full cost. Start with a much smaller budget or savings, and set an
 introductory fee that a lawyer confirms is still fair market value.
