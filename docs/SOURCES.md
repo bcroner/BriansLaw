@@ -31,6 +31,7 @@ Checked December 31, 2026. Rules change, so check again before each release and 
 - Whether a nonprofit is exempt from registration under Bus. & Prof. Code § 6401
 - That someone else must serve restraining order papers, and what happens if you miss the hearing
 - The features of a qualified legal services project in `FIRM.md`
-- Whether the network counts as a franchise, whether a free nonprofit network avoids that, and whether AB 2305 reaches it
+- Whether the network counts as a franchise, whether AB 2305 reaches it
+- Whether cost plus 20% counts as fair market value, how excess can be returned, and which company type can lock in the cap
 - The contract rules in `FRANCHISE.md`, and the state table beyond California and Arizona
 - All three letter templates

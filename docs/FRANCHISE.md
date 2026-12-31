@@ -65,18 +65,40 @@ general feedback on the idea is a good question to put to that lawyer first.
 An Arizona license doesn't open California. California limits its lawyers from sharing fees with
 nonlawyer-owned firms elsewhere, with fines of at least $10,000.
 
-## Keeping it affordable
+## Pricing: for-profit, capped at cost plus 20%
 
-The clients can't pay much, so the firms can't pay the network much. Two ways to handle that:
+The network is a for-profit company that limits its own profit. **It charges what the service costs,
+plus 20%.** The 20% pays the founder for risk, investment and sacrifice. Anything above it goes back
+to the firms.
 
-- **Nonprofit network.** Grants and donations cover the network, and firms join free or nearly free.
-  Dropping the fee may also take it outside franchise law. **This fits the mission best.**
-- **For-profit network.** Firms pay the fixed fee from low flat prices, or from fees a court orders the
-  landlord to pay.
+- **20% of the network's costs, not of the firms' income.** A share of a law firm's revenue would be
+  fee sharing, which is banned. Costs plus 20% is a fixed dollar amount.
+- **That is 16.7% of the network's revenue.** Costs of $100 make a price of $120, and $20 of $120 is profit.
+- **Set the fee in advance**, once a year, from a published budget. It must also be fair market value.
+- **Return any excess** as an equal credit to every firm, never based on a firm's cases or income.
+- **Count the founder's salary as a cost, and publish it.** Otherwise a large salary could hide extra profit.
+- **Put the cap in writing**: in every firm's contract and in the company's founding documents. Ask the
+  lawyers whether a California benefit corporation or social purpose corporation suits this.
+
+### What it means in dollars
+
+Made-up planning numbers: the network costs $180,000 a year to run, including the founder's salary, plus
+$6,000 for each firm. The last column assumes a firm charges $300 per case.
+
+| Firms | Network cost a year | 20% profit a year | Fee per firm a month | Cases a month to cover the fee |
+|---|---|---|---|---|
+| 1 | $186,000 | $37,200 | $18,600 | 62 |
+| 5 | $210,000 | $42,000 | $4,200 | 14 |
+| 10 | $240,000 | $48,000 | $2,400 | 8 |
+| 25 | $330,000 | $66,000 | $1,320 | 4 |
+| 50 | $480,000 | $96,000 | $960 | 3 |
+
+The first few firms can't carry the full cost. Start with a much smaller budget or savings, and set an
+introductory fee that a lawyer confirms is still fair market value.
 
 ## Order of work
 
-1. Ethics lawyer and franchise lawyer review this page and choose nonprofit or for-profit.
+1. Ethics lawyer and franchise lawyer review this page, including the 20% cap.
 2. Form the network company, and clear and register the name as a trademark.
 3. Sign one Orange County firm. It proves the model on deposit cases.
 4. Measure clients helped, money recovered and hours per case for six months.

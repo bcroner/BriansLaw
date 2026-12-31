@@ -59,7 +59,7 @@ law firm" beside the name everywhere, or serve the public under a different name
 2. **Call Community Legal Aid SoCal and Public Law Center.** Ask what they turn away most, then build for that gap.
 3. **Get the site and templates reviewed** by a California landlord-tenant lawyer and a family lawyer.
 4. **Find the first local lawyer**, after a franchise lawyer says what you may offer them.
-5. **Form the network company**, as a nonprofit or for-profit, once the lawyers in step 1 have advised on it.
+5. **Form the for-profit network company**, with its 20% cap, once the lawyers in step 1 have advised on it.
 6. **Launch with one service.** Deposit claims fit best: small claims court allows no lawyers at trial, and the rules are clear.
 
 ## Rules for the future firm
@@ -71,6 +71,8 @@ law firm" beside the name everywhere, or serve the public under a different name
 
 ## Paying for it
 
-Grants, donations and law school partnerships come first. Some tenant and civil rights laws also
+The network company is for-profit, capped at cost plus 20% ([FRANCHISE.md](FRANCHISE.md)), so it generally
+can't take tax-deductible donations and will qualify for few grants. A local firm that is a nonprofit can. Some tenant and civil rights laws also
 let a winning client recover attorney's fees from the other side. Because
-§ 13406(b)(2) bans contingency fees, a lawyer must design how the firm collects those.
+§ 13406(b)(2) bans contingency fees, a lawyer must design how a nonprofit firm
+collects those.
