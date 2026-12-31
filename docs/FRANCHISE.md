@@ -121,7 +121,23 @@ All of these are the local firm's income. The network gets only its fixed fee.
 | **The firm stands alone** | It pays its lawyers, insurance and network fee from its own income | The firm chooses: change services, or leave with no penalty |
 | **The network stands alone** | Fees cover costs plus up to 20%, without the founder adding money | Cut network costs. Don't add firms to hide the gap. |
 
-The founder may fund the launch, but sets the total and an end date in advance.
+### Funding the launch: open-ended commitment, limited stakes
+
+The founder is committed for as long as it takes. The money still goes in one stage at a time, because
+a business with unlimited backing can never fail a viability test.
+
+| Stage | Spend only on | Move on when |
+|---|---|---|
+| 1. Advice | One ethics consultation, one franchise consultation | Both lawyers say the structure can work |
+| 2. Review | Lawyer review of the site and letters | The draft notices can come off |
+| 3. One firm | Company formation, insurance, the smallest useful software budget | The firm and network pass all four tests, two quarters in a row |
+| 4. Growth | Franchise registration if required, then more firms | Each new firm passes on its own |
+
+- **Get a written price before each stage**, and set that stage's limit then.
+- **If a stage fails, stop and change the plan** before adding money. The commitment is to the mission,
+  not to one version of it.
+- **Protect the founder.** No rent money, emergency savings or retirement funds, and no personal
+  guarantees. Keep company money in its own account.
 
 **The tests judge the business, never a case.** The network can't use them to push lawyers to take,
 settle or drop anyone's case. Firms report pass or fail, without client information.

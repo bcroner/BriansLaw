@@ -29,6 +29,7 @@ donations, and every part has to pay its own way.
 - `site/`: the self-help page. Open `site/index.html`. Nothing typed is sent or saved.
 - `docs/FIRM.md`: how a nonlawyer founder can lawfully start this
 - `docs/FRANCHISE.md`: the founder's network company and the lawyer-owned local firms
+- `docs/LAWYER-QUESTIONS.md`: what to ask at the first two consultations
 - `docs/LANDLORD.md`: how renters win against a large landlord
 - `docs/PROTECTIVE-ORDERS.md`: boundaries with an ex, and which order fits
 - `docs/SOURCES.md`: where each rule came from, and what still needs checking
