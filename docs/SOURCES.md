@@ -17,6 +17,10 @@ Checked December 31, 2026. Rules change, so check again before each release and 
 | Paid document help | Bus. & Prof. Code § 6400; Orange County 2026 UDA application |
 | Irvine Company settlement, $175,000 | California DFEH press release, December 17, 2015 (search extract only; the full page would not load) |
 | Palmer settlement, $12.5 million | News report carried by AOL |
+| Support companies for lawyer-owned firms; AB 931 | Holland & Knight, October 14, 2025; Bloomberg Law, October 12, 2025 |
+| AB 2305, Bus. & Prof. Code §§ 6134-6134.14 | DLA Piper, October 2026 (law firm summary; the statute itself was not read) |
+| Franchise registration, 14 days, filing fees | dfpi.ca.gov franchise pages |
+| Arizona nonlawyer ownership | Holland & Knight, December 8, 2025; Ariz. Code of Judicial Admin. § 7-209 |
 
 ## Written from general knowledge. A lawyer must confirm.
 
@@ -27,4 +31,6 @@ Checked December 31, 2026. Rules change, so check again before each release and 
 - Whether a nonprofit is exempt from registration under Bus. & Prof. Code § 6401
 - That someone else must serve restraining order papers, and what happens if you miss the hearing
 - The features of a qualified legal services project in `FIRM.md`
+- Whether the network counts as a franchise, whether a free nonprofit network avoids that, and whether AB 2305 reaches it
+- The contract rules in `FRANCHISE.md`, and the state table beyond California and Arizona
 - All three letter templates

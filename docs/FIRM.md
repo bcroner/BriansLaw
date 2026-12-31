@@ -27,8 +27,9 @@ A fourth path comes from *Frye v. Tenderloin Housing Clinic* (2006) 38 Cal.4th 2
 state Supreme Court held that § 13406(b) is not the only way a nonprofit can practice law.
 Whether a new group fits that ruling is a question for an ethics lawyer.
 
-**Recommended:** start as a support organization, partner with an existing legal aid group for
-the lawyers, and form the nonprofit law corporation once lawyers will serve as its directors.
+**Chosen direction:** the founder owns a support and branding company, and lawyers in each state own
+the local firms. [FRANCHISE.md](FRANCHISE.md) sets out how that works. The nonprofit law corporation
+stays available as one form a local firm can take.
 
 ## What a nonlawyer can and can't do now
 
@@ -54,11 +55,11 @@ law firm" beside the name everywhere, or serve the public under a different name
 
 ## First 90 days
 
-1. **Pay for one consultation with a legal ethics lawyer.** Ask about structure, the name and the site.
+1. **Pay for one consultation with a legal ethics lawyer.** Ask about structure, the name and the site. Consult a franchise lawyer too.
 2. **Call Community Legal Aid SoCal and Public Law Center.** Ask what they turn away most, then build for that gap.
 3. **Get the site and templates reviewed** by a California landlord-tenant lawyer and a family lawyer.
-4. **Recruit two or three lawyers** as founding directors or advisers.
-5. **Incorporate the support nonprofit** and apply for federal and state tax exemption.
+4. **Find the first local lawyer**, after a franchise lawyer says what you may offer them.
+5. **Form the network company**, as a nonprofit or for-profit, once the lawyers in step 1 have advised on it.
 6. **Launch with one service.** Deposit claims fit best: small claims court allows no lawyers at trial, and the rules are clear.
 
 ## Rules for the future firm

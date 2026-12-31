@@ -17,7 +17,7 @@ Violence Hotline: 1-800-799-7233.
 |---|---|---|
 | 1. Self-help | Free information, deadline tools, letter templates, referrals | A California lawyer to review it |
 | 2. Clinic | Lawyers advise people at scheduled sessions | A partner legal aid group or volunteer lawyers, and insurance |
-| 3. Law firm | Represents people in court | A licensed entity run by lawyers |
+| 3. Local firms | Represent people in court under the BriansLaw name | Firms owned by lawyers licensed in each state |
 
 [docs/FIRM.md](docs/FIRM.md) explains why the order matters and what you can and can't do at each stage.
 
@@ -25,6 +25,7 @@ Violence Hotline: 1-800-799-7233.
 
 - `site/`: the self-help page. Open `site/index.html`. Nothing typed is sent or saved.
 - `docs/FIRM.md`: how a nonlawyer founder can lawfully start this
+- `docs/FRANCHISE.md`: the founder's network company and the lawyer-owned local firms
 - `docs/LANDLORD.md`: how renters win against a large landlord
 - `docs/PROTECTIVE-ORDERS.md`: boundaries with an ex, and which order fits
 - `docs/SOURCES.md`: where each rule came from, and what still needs checking
