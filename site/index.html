@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Legal self-help for Orange County renters and families</title>
+<style>
+:root{--ink:#1d2733;--soft:#55616e;--bg:#fbfaf7;--card:#fff;--line:#d8d5cc;--main:#1f5a4c;--warn:#8a3b12;--warnbg:#fdf1e7}
+@media(prefers-color-scheme:dark){:root{--ink:#eceae4;--soft:#a9b2ba;--bg:#14191e;--card:#1d242b;--line:#38424c;--main:#7cc7b2;--warn:#f2b48c;--warnbg:#33241a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:1.25rem 1rem 6rem}
+h1{font:600 2rem/1.2 Georgia,serif;margin:1rem 0 .5rem}h2{font:600 1.4rem/1.25 Georgia,serif;margin:0 0 .5rem}
+a{color:var(--main)}
+section{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:1.1rem;margin:1.25rem 0;scroll-margin-top:1rem}
+label{display:block;margin:.7rem 0 .2rem;font-weight:600}
+input,select,textarea{width:100%;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--soft);border-radius:5px;padding:.55rem}
+button{font:600 1rem system-ui;background:var(--main);color:var(--card);border:0;border-radius:5px;padding:.7rem 1rem;margin:.9rem .4rem 0 0;cursor:pointer}
+:focus-visible{outline:3px solid var(--warn);outline-offset:2px}
+.notice{background:var(--warnbg);border-left:4px solid var(--warn);padding:.7rem .9rem;margin:1rem 0}
+.out{margin-top:1rem}.out:empty{display:none}.out strong.big{display:block;font:600 1.5rem Georgia,serif}
+.soft{color:var(--soft);font-size:.93rem}
+#leave{position:fixed;right:1rem;bottom:1rem;background:#8a2c14;color:#fff;margin:0;z-index:9}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--line);padding:.4rem;text-align:left;vertical-align:top}
+@media print{body *{visibility:hidden}#log,#log *{visibility:visible}#log{position:absolute;top:0;left:0;border:0}#log form,#log button{display:none}}
+</style>
+</head>
+<body>
+<button id="leave" type="button">Leave this page fast</button>
+<main>
+<h1>Legal self-help for Orange County renters and families</h1>
+<p>Work out a deadline, check a deposit or a rent increase, keep a record, and find a free lawyer.</p>
+<div class="notice"><strong>Draft. Not yet reviewed by a lawyer.</strong> This is general information, not legal advice. We are not a law firm, and using this page does not make anyone your lawyer. Check anything important with one of the <a href="#help">free offices below</a>.</div>
+<p class="soft">What you type stays on this page. It is not sent or saved, and it is gone when you close or reload. The visit can still show in your browser history. If someone checks your devices, use a different one.</p>
+<nav><a href="#evict">Eviction papers</a> · <a href="#dep">Deposit</a> · <a href="#rent">Rent increase</a> · <a href="#safe">Restraining orders</a> · <a href="#log">Record</a> · <a href="#help">Free lawyers</a></nav>
+
+<section id="evict"><h2>I got eviction court papers</h2>
+<p>These say Summons and Complaint. A 3-day, 30-day or 60-day notice is not a court case yet, but get help with it now. If you miss the deadline for court papers, you can lose without a judge hearing your side.</p>
+<form><label for="em">How did you get them?</label>
+<select id="em"><option value="">Choose one</option><option value="handed">Handed to me, or left near me when I would not take them</option><option value="mailed">Left with someone else or posted, and also mailed</option></select>
+<label for="ed">Date they were handed to you, or the postmark date</label><input id="ed" type="date">
+<button>Find my deadline</button></form><div class="out" role="status"></div>
+<p class="soft">You respond with form UD-105 (Answer). If you cannot afford the filing fee, ask the clerk for a fee waiver. <a href="https://selfhelp.courts.ca.gov/eviction-tenant" rel="noopener noreferrer">Court eviction guide</a></p></section>
+
+<section id="dep"><h2>My landlord kept my deposit</h2>
+<p>The landlord has 21 days after you move out to return the deposit or send an itemized list of what was kept and why. They cannot charge you for ordinary wear.</p>
+<form><label for="dm">Move-out date</label><input id="dm" type="date">
+<label for="dp">Deposit you paid ($)</label><input id="dp" type="number" min="0" step="0.01">
+<label for="dr">Amount returned ($)</label><input id="dr" type="number" min="0" step="0.01" value="0">
+<label for="df">Deductions you agree are fair ($)</label><input id="df" type="number" min="0" step="0.01" value="0">
+<button>Work it out</button></form><div class="out" role="status"></div></section>
+
+<section id="rent"><h2>My rent went up</h2>
+<p>For increases that take effect August 1, 2026 to July 31, 2027, the state cap in Orange County is 8.7% in 12 months. It covers most housing more than 15 years old. Some homes are exempt, and Santa Ana has a lower cap of its own.</p>
+<form><label for="ro">Lowest rent in the last 12 months ($ a month)</label><input id="ro" type="number" min="0" step="0.01">
+<label for="rn">New rent ($ a month)</label><input id="rn" type="number" min="0" step="0.01">
+<label for="re">Date the new rent starts</label><input id="re" type="date">
+<button>Check the increase</button></form><div class="out" role="status"></div></section>
+
+<section id="safe"><h2>I need someone to leave me alone</h2>
+<div class="notice">In danger now? Call 911. The National Domestic Violence Hotline is <a href="tel:18007997233">1-800-799-7233</a>. It helps men and women.</div>
+<p>In California the kind of order depends on who the person is to you.</p>
+<div class="scroll"><table><tr><th>Who they are</th><th>Order</th></tr>
+<tr><td>Spouse, ex-spouse, someone you dated, your child's other parent, or a close relative</td><td>Domestic violence restraining order. There is no filing fee.</td></tr>
+<tr><td>Neighbor, roommate, co-worker or anyone else</td><td>Civil harassment restraining order</td></tr></table></div>
+<p>Abuse does not have to be physical. It can include threats, stalking, harassment and controlling behavior. A judge decides, based on what you write under oath and can show.</p>
+<p>If there is no abuse and you want less contact, or clear rules for handing over children, a family court order or a written agreement may fit better.</p>
+<p><strong>In Orange County:</strong> the Domestic Violence Assistance Program helps with the forms for free at Lamoreaux Justice Center, 341 The City Drive, Orange, 7th floor. Call <a href="tel:17149356175">714-935-6175</a>. File by 2:00 p.m., Monday to Friday. <a href="https://selfhelp.courts.ca.gov/DV-restraining-order" rel="noopener noreferrer">Court guide and forms</a></p></section>
+
+<section id="log"><h2>Keep a record</h2>
+<p>Write down what happened, soon after it happened, in plain facts. Print it before you leave, because this page does not save it.</p>
+<form><label for="ld">Date</label><input id="ld" type="date"><label for="lw">What happened</label><textarea id="lw" rows="3"></textarea>
+<label for="lp">Proof or witnesses</label><input id="lp" type="text"><button>Add to my record</button></form>
+<div class="out" role="status"></div><div class="scroll"><table id="rows" hidden><thead><tr><th>Date</th><th>What happened</th><th>Proof</th></tr></thead><tbody></tbody></table></div>
+<button type="button" id="print">Print my record</button></section>
+
+<section id="help"><h2>Free lawyers and court help</h2>
+<ul><li><strong>Community Legal Aid SoCal</strong>, evictions, family law, debt: <a href="tel:17145715200">714-571-5200</a></li>
+<li><strong>Public Law Center</strong>, 601 Civic Center Drive West, Santa Ana: <a href="tel:17145411010">714-541-1010</a></li>
+<li><strong>Court Self-Help Center</strong>, evictions and small claims: 700 Civic Center Drive West, Santa Ana. <a href="https://www.occourts.org/self-help" rel="noopener noreferrer">Hours and other locations</a></li></ul>
+<p class="soft">The first two serve people with low incomes. If you earn too much, ask them for a lawyer referral service.</p></section>
+<p class="soft">Rules checked December 31, 2026. California only.</p>
+</main>
+<script src="rules.js"></script>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const num = id => $(id).value.trim() === '' ? NaN : Number($(id).value);
+const usd = n => n.toLocaleString('en-US', { style: 'currency', currency: 'USD' });
+const day = s => new Date(s + 'T00:00:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+function show(box, big, lines) {
+  box.textContent = '';
+  if (big) { const b = document.createElement('strong'); b.className = 'big'; b.textContent = big; box.append(b); }
+  for (const l of lines) { const p = document.createElement('p'); p.textContent = l; box.append(p); }
+}
+function wire(id, fn) {
+  const s = $(id), f = s.querySelector('form'), box = s.querySelector('.out');
+  f.addEventListener('submit', e => { e.preventDefault(); try { fn(box, f); } catch (err) { show(box, '', [err.message]); } });
+  f.addEventListener('input', () => { box.textContent = ''; });
+}
+wire('evict', box => {
+  const r = Rules.evictionAnswer($('ed').value, $('em').value);
+  const lines = ['File your Answer by this date. Sooner is safer, so go today if you can.'];
+  if (r.withHolidays !== r.fileBy) lines.push('Court holidays may give you until ' + day(r.withHolidays) + '. Do not count on that unless the Self-Help Center confirms it.');
+  lines.push('If this date has already passed, go to the court right away. You may still be able to file.');
+  show(box, day(r.fileBy), lines);
+});
+wire('dep', box => {
+  const r = Rules.deposit($('dm').value, num('dp'), num('dr'), num('df'));
+  const lines = ['The landlord\'s list or refund was due by ' + day(r.accountingDue) + '.'];
+  if (r.owed > 0) {
+    lines.push('If a judge finds they kept it in bad faith, the judge can add up to ' + usd(r.penaltyMax) + '. That is a maximum, and many cases get less or nothing extra.');
+    lines.push(r.fitsSmallClaims ? 'Even the maximum fits in small claims court, where the limit is $12,500 and neither side can have a lawyer at the trial.' : 'The maximum is over the $12,500 small claims limit. You can ask for less to stay in small claims, or talk to a lawyer about a larger case.');
+    lines.push('A written demand letter usually comes first.');
+  }
+  show(box, r.owed > 0 ? usd(r.owed) + ' in dispute' : 'Nothing left in dispute', lines);
+});
+wire('rent', box => {
+  const r = Rules.rentCap(num('ro'), num('rn'), $('re').value);
+  show(box, r.over ? 'Over the state cap by ' + usd(r.overBy) + ' a month' : 'Within the state cap', [
+    'Your increase is ' + r.percent + '%. The most the cap allows is ' + usd(r.max) + ' a month, if your home is covered.',
+    r.over ? 'First check whether your home is exempt. Then get advice before you pay less than the landlord asks, because unpaid rent can lead to an eviction case.' : 'You still must get proper written notice.']);
+});
+wire('log', (box, f) => {
+  if (!$('ld').value || !$('lw').value.trim()) throw new Error('Enter a date and what happened.');
+  const tr = document.createElement('tr'); tr.dataset.d = $('ld').value;
+  for (const t of [$('ld').value, $('lw').value.trim(), $('lp').value.trim()]) { const td = document.createElement('td'); td.textContent = t; tr.append(td); }
+  const body = $('rows').tBodies[0]; body.append(tr);
+  [...body.rows].sort((a, b) => a.dataset.d.localeCompare(b.dataset.d)).forEach(x => body.append(x));
+  $('rows').hidden = false; f.reset(); show(box, '', ['Added.']);
+});
+$('print').addEventListener('click', () => window.print());
+$('leave').addEventListener('click', () => { document.body.textContent = ''; window.location.replace('https://www.weather.gov/'); });
+</script>
+</body></html>
