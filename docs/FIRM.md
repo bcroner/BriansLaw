@@ -13,7 +13,7 @@ judgment (Rule of Professional Conduct 5.4).
 
 So a founder without a license can build and run the organization, but can't be the firm.
 
-## Three lawful structures
+## Three nonprofit structures
 
 | | Nonprofit law corporation | Qualified legal services project | Support organization |
 |---|---|---|---|
@@ -27,9 +27,9 @@ A fourth path comes from *Frye v. Tenderloin Housing Clinic* (2006) 38 Cal.4th 2
 state Supreme Court held that § 13406(b) is not the only way a nonprofit can practice law.
 Whether a new group fits that ruling is a question for an ethics lawyer.
 
-**Chosen direction:** the founder owns a support and branding company, and lawyers in each state own
-the local firms. [FRANCHISE.md](FRANCHISE.md) sets out how that works. The nonprofit law corporation
-stays available as one form a local firm can take.
+**Chosen direction:** none of the three. BriansLaw is for-profit and takes no donations. The founder
+owns a support and branding company, and lawyers in each state own for-profit local firms.
+[FRANCHISE.md](FRANCHISE.md) sets out how that works. The table stays here as background.
 
 ## What a nonlawyer can and can't do now
 
@@ -71,8 +71,6 @@ law firm" beside the name everywhere, or serve the public under a different name
 
 ## Paying for it
 
-The network company is for-profit, capped at cost plus 20% ([FRANCHISE.md](FRANCHISE.md)), so it generally
-can't take tax-deductible donations and will qualify for few grants. A local firm that is a nonprofit can. Some tenant and civil rights laws also
-let a winning client recover attorney's fees from the other side. Because
-§ 13406(b)(2) bans contingency fees, a lawyer must design how a nonprofit firm
-collects those.
+No donations or charitable grants. Local firms earn flat fees, contingency fees and court-awarded fees.
+The network earns a fixed fee capped at its costs plus 20%. Every part must pass a quarterly viability
+test. See [FRANCHISE.md](FRANCHISE.md).

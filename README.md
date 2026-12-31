@@ -13,10 +13,13 @@ Violence Hotline: 1-800-799-7233.
 
 ## The plan
 
+BriansLaw is for-profit, with the network's profit capped at 20% over cost. It takes no charitable
+donations, and every part has to pay its own way.
+
 | Stage | What it does | What it needs |
 |---|---|---|
 | 1. Self-help | Free information, deadline tools, letter templates, referrals | A California lawyer to review it |
-| 2. Clinic | Lawyers advise people at scheduled sessions | A partner legal aid group or volunteer lawyers, and insurance |
+| 2. First firm | Lawyers advise people and prepare small claims cases | The first lawyer-owned local firm, charging low flat fees, with insurance |
 | 3. Local firms | Represent people in court under the BriansLaw name | Firms owned by lawyers licensed in each state |
 
 [docs/FIRM.md](docs/FIRM.md) explains why the order matters and what you can and can't do at each stage.
