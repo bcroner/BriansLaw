@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block main %}<h1>{{ matter.intake.name }}</h1>
+<p>{{ matter.intake.get_topic_display }} · {{ matter.get_fee_display }} · Lawyer: {{ matter.lawyer }} · Agreement signed {{ matter.agreement_signed_on }}</p>
+<div class="msg error"><strong>Before you contact them:</strong> {{ matter.intake.contact }}. {{ matter.intake.safe_contact }}</div>
+<section><h2>Deadlines</h2><table>{% for d in matter.deadlines.all %}<tr><td{% if not d.done_at and d.due <= today %} class="late"{% endif %}>{{ d.due }}</td><td>{{ d.what }}<br><span class="soft">{{ d.source }}</span></td><td>{% if d.done_at %}Done{% else %}<form method="post" action="{% url 'deadline_done' d.pk %}">{% csrf_token %}<button class="plain">Mark done</button></form>{% endif %}</td></tr>{% empty %}<tr><td>None yet</td></tr>{% endfor %}</table>
+<form method="post" action="{% url 'matter_add' matter.pk 'deadline' %}">{% csrf_token %}{{ deadline_form.as_p }}<button>Add deadline</button></form></section>
+<section><h2>Notes</h2><form method="post" action="{% url 'matter_add' matter.pk 'note' %}">{% csrf_token %}{{ note_form.as_p }}<button>Add note</button></form>
+{% for n in matter.notes.all %}<p class="soft">{{ n.author }}, {{ n.created_at|date:"M j, Y, P" }}</p><p class="pre">{{ n.text }}</p>{% endfor %}</section>
+<section><h2>Bills</h2><table>{% for b in bills %}<tr><td>{{ b.invoice.milligrams }} mg</td><td>{% if b.invoice.paid_at %}Paid {{ b.invoice.paid_at|date }}{% else %}Not paid{% endif %}</td><td><a href="{% url 'pay' b.invoice.token %}">Client's payment link</a></td></tr>{% empty %}<tr><td>None yet</td></tr>{% endfor %}</table>
+{% if member.may_practice %}<form method="post" action="{% url 'matter_add' matter.pk 'bill' %}">{% csrf_token %}{{ bill_form.as_p }}<button>Make bill</button></form>{% endif %}</section>
+<section><h2>Who can open this file</h2><p>{{ matter.team.all|join:", " }}</p><form method="post" action="{% url 'matter_add' matter.pk 'team' %}">{% csrf_token %}{{ team_form.as_p }}<button>Give access</button></form></section>{% endblock %}

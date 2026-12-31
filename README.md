@@ -27,6 +27,8 @@ donations, and every part has to pay its own way.
 ## What's here
 
 - `site/`: the self-help page. Open `site/index.html`. Nothing typed is sent or saved.
+- `app/`: draft 1.0 of the firm and network offices. [docs/SOFTWARE.md](docs/SOFTWARE.md) explains it.
+- `nomgr_bridge/`: asks NOMGR whether a payment may clear
 - `docs/FIRM.md`: how a nonlawyer founder can lawfully start this
 - `docs/FRANCHISE.md`: the founder's network company and the lawyer-owned local firms
 - `docs/LAWYER-QUESTIONS.md`: what to ask at the first two consultations
@@ -35,10 +37,22 @@ donations, and every part has to pay its own way.
 - `docs/SOURCES.md`: where each rule came from, and what still needs checking
 - `templates/`: letters a renter can fill in and send
 
-## Tests
+## Run the software
 
-    node --test
+You need Python 3.12+, Node 22+ and a C++17 compiler (on a Mac, `xcode-select --install`).
+
+    make setup
+    make demo
+    make run-firm       # http://localhost:8001, sign in as ana (lawyer) or sam (staff)
+    make run-network    # http://localhost:8002, sign in as founder
+
+The demo password is `brianslaw-demo`. The people are invented and the gold is pretend. `make test` runs every test.
+If you cloned without `--recurse-submodules`, `make setup` fetches NOMGR for you.
 
 ## Privacy
 
 This repository is public. Never put a real person's name, address or case facts in it.
+
+## License
+
+GNU Affero General Public License v3, the same as NOMGR, whose code this links. See `LICENSE`.

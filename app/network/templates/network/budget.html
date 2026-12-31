@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block main %}<h1>{{ budget.year }} budget</h1>
+<section><h2>The fee</h2><p class="big">{{ fee }} mg a month for each firm</p><p>Costs of {{ cost }} mg, plus 20%, is {{ cap }} mg. Shared by {{ budget.planned_firms }} planned firm{{ budget.planned_firms|pluralize }} over 12 months.</p>
+{% if budget.monthly_fee_mg is None %}<form method="post" action="{% url 'budget_do' budget.year 'lock' %}">{% csrf_token %}<button>Set this fee for the year</button></form>{% else %}<p>Set for the year.</p>{% endif %}
+{% if budget.actual_cost_mg is not None %}<p><strong>Year closed.</strong> Real cost: {{ budget.actual_cost_mg }} mg. Credit to every firm: {{ budget.credit_per_firm_mg }} mg.</p>{% endif %}</section>
+<section><h2>Costs</h2><table>{% for l in budget.lines.all %}<tr><td>{{ l.label }}{% if l.founder_pay %} (founder's pay){% endif %}</td><td>{{ l.milligrams }} mg</td></tr>{% empty %}<tr><td>None yet</td></tr>{% endfor %}</table>
+{% if budget.monthly_fee_mg is None %}<form method="post" action="{% url 'budget_do' budget.year 'line' %}">{% csrf_token %}{{ line.as_p }}<button>Add cost</button></form>{% endif %}</section>
+{% if budget.monthly_fee_mg is not None %}<section><h2>Monthly bills</h2><table>{% for f in fees %}<tr><td>Month {{ f.month }}</td><td>{{ f.firm }}</td><td>{{ f.invoice.milligrams }} mg</td><td>{% if f.invoice.paid_at %}Paid{% else %}<a href="{% url 'pay' f.invoice.token %}">Payment link</a>{% endif %}</td></tr>{% empty %}<tr><td>None yet</td></tr>{% endfor %}</table>
+{% if budget.actual_cost_mg is None %}<form method="post" action="{% url 'budget_do' budget.year 'bill' %}">{% csrf_token %}{{ month.as_p }}<button>Bill every active firm</button></form></section>
+<section><h2>Close the year</h2><form method="post" action="{% url 'budget_do' budget.year 'close' %}">{% csrf_token %}{{ close.as_p }}<button>Close and work out credits</button></form>{% endif %}</section>{% endif %}{% endblock %}

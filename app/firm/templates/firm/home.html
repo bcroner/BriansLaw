@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block main %}<h1>{{ firm.name|default:"Set up the firm" }}</h1>
+{% if firm %}<p class="soft">Responsible lawyer: {{ firm.responsible_lawyer }}</p>{% endif %}
+{% if member.is_lawyer and not member.may_practice %}<div class="msg error">Your license check is missing or older than 90 days. You can't clear conflicts, accept clients or bill until it is updated.</div>{% endif %}
+<section><h2>My deadlines</h2>{% if deadlines %}<table><tr><th>Due</th><th>What</th><th>Client</th></tr>
+{% for d in deadlines %}<tr><td{% if d.due <= today %} class="late"{% endif %}>{{ d.due }}{% if d.due < today %} (late){% elif d.due == today %} (today){% endif %}</td><td>{{ d.what }}</td><td><a href="{% url 'matter' d.matter_id %}">{{ d.matter.intake.name }}</a></td></tr>{% endfor %}</table>{% else %}<p>No open deadlines.</p>{% endif %}</section>
+<section><h2>People waiting</h2>{% if intakes %}<table><tr><th>Name</th><th>About</th><th>Urgent date</th><th>Status</th></tr>
+{% for i in intakes %}<tr><td><a href="{% url 'intake' i.pk %}">{{ i.name }}</a></td><td>{{ i.get_topic_display }}</td><td>{{ i.urgent_date|default:"None given" }}</td><td>{{ i.get_status_display }}</td></tr>{% endfor %}</table>{% else %}<p>Nobody is waiting. <a href="{% url 'intake_new' %}">Start an intake</a></p>{% endif %}</section>
+<section><h2>My open matters</h2><ul>{% for m in matters %}<li><a href="{% url 'matter' m.pk %}">{{ m.intake.name }}</a>, {{ m.intake.get_topic_display }}</li>{% empty %}<li>None yet</li>{% endfor %}</ul></section>{% endblock %}

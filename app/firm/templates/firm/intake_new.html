@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block main %}<h1>New intake</h1>
+<div class="msg error"><strong>Names first, story later.</strong> Don't write down or ask what happened until a lawyer has checked for conflicts. If they are in danger now, tell them to call 911.</div>
+<section><form method="post">{% csrf_token %}{{ form.as_p }}<button>Save and check conflicts</button></form></section>{% endblock %}

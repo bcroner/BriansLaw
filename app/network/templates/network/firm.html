@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block main %}<h1>{{ firm.name|default:"Add a firm" }}</h1>
+{% if firm %}<section>{% if firm.active %}<p>Active since {{ firm.joined_on }}.</p><form method="post" action="{% url 'firm_status' firm.pk 'leave' %}">{% csrf_token %}<button class="plain">The firm is leaving</button></form><p class="soft">A firm can leave any day, without a penalty.</p>{% elif firm.left_on %}<p>Left on {{ firm.left_on }}.</p>{% else %}<form method="post" action="{% url 'firm_status' firm.pk 'join' %}">{% csrf_token %}<button>Join the network</button></form>{% endif %}</section>{% endif %}
+<section><form method="post">{% csrf_token %}{{ form.as_p }}<button>Save</button></form></section>{% endblock %}

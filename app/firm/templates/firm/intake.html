@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% block main %}<h1>{{ intake.name }}</h1>
+<p>{{ intake.get_topic_display }} · {{ intake.get_status_display }}{% if intake.urgent_date %} · <strong>Urgent date: {{ intake.urgent_date }}</strong>{% endif %}</p>
+<section><h2>Reaching them safely</h2><p>{{ intake.contact }}</p><p>{{ intake.safe_contact }}</p></section>
+<section><h2>Names</h2><ul>{% for p in intake.parties.all %}<li>{{ p.name }}, {{ p.get_side_display }}</li>{% endfor %}</ul></section>
+{% if intake.status == "new" %}<section><h2>Conflict check</h2>
+{% if matches %}<p><strong>{{ matches|length }} possible match{{ matches|length|pluralize:"es" }}.</strong></p><table><tr><th>This intake</th><th>Already known</th><th>When</th></tr>
+{% for mine, other in matches %}<tr><td>{{ mine.name }}, {{ mine.get_side_display }}</td><td>{{ other.name }}, {{ other.get_side_display }}</td><td>{{ other.intake.created_at|date }}</td></tr>{% endfor %}</table>
+{% else %}<p>No similar names found. The software can miss nicknames and related companies, so a lawyer still decides.</p>{% endif %}
+{% if member.may_practice %}<form method="post">{% csrf_token %}{{ conflict.as_p }}<button name="action" value="clear">No conflict</button> <button class="plain" name="action" value="decline">Conflict: decline</button></form>{% else %}<p>A lawyer has to decide this.</p>{% endif %}</section>
+{% elif intake.status == "clear" %}<section><h2>Accept as a client</h2><p class="soft">Conflict decision by {{ intake.decided_by }}: {{ intake.conflict_note }}</p>
+{% if member.may_practice %}<form method="post">{% csrf_token %}{{ accept.as_p }}<button name="action" value="accept">Open the matter</button></form>{% else %}<p>A lawyer has to accept the client.</p>{% endif %}</section>
+{% elif intake.status == "declined" %}<section><p>Declined by {{ intake.decided_by }}: {{ intake.conflict_note }}</p><p>Tell the person promptly, and mention any deadline, so they can find another lawyer.</p></section>{% endif %}{% endblock %}
